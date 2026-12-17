@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#98142a" />
+    <meta name="description" content="Les chiffres clés du parcours du don et de l’action des Restos du Cœur." />
+    <title>Statistiques — Du don à l’assiette</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="site">
+      <header class="top">
+        <a class="brand" href="./index.html">
+          <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.1 5c2.1 0 3.9 1.2 5.9 3.4C14 6.2 15.8 5 17.9 5c3.3 0 5.1 3.4 3.7 6.7C19.5 16.4 12 21 12 21z" /></svg>
+          <span>Du don à l’assiette</span>
+        </a>
+        <nav class="navigation" aria-label="Navigation du webdoc">
+          <a href="./index.html">Accueil</a>
+          <a href="./articles.html">Articles</a>
+          <a href="./statistiques.html" aria-current="page">Statistiques</a>
+          <a href="./photos.html">Photos</a>
+          <a href="./medias.html">Vidéo &amp; audio</a>
+        </nav>
+      </header>
+      <main>
+        <section class="page card data-visualization" id="statistiques">
+          <header class="data-intro">
+            <p class="section-kicker">Campagne 2025-2026</p>
+            <h2>La solidarité face à une demande record</h2>
+            <p>Les Restos du Cœur ont accueilli <strong>1,4 million de personnes</strong> et distribué <strong>186 millions de repas</strong>. Les anneaux montrent la progression par rapport à la campagne précédente.</p>
+          </header>
+          <div class="data-charts">
+            <article class="donut-group" aria-labelledby="meals-title">
+              <h3 id="meals-title" class="visually-hidden">Repas distribués en 2025-2026</h3>
+              <div class="donut-chart meals-chart" role="img" aria-label="186 millions de repas en 2025-2026, soit 25 millions de plus que les 161 millions de la campagne précédente.">
+                <div class="donut-hole"><strong>Repas distribués</strong><span>186 M</span><small>en 2025-2026</small></div>
+              </div>
+              <ul class="donut-legend">
+                <li><span>Campagne 2024-2025</span><strong>161 M</strong><i class="legend-swatch swatch-blue" aria-hidden="true"></i></li>
+                <li><span>Repas supplémentaires</span><strong>+25 M</strong><i class="legend-swatch swatch-yellow" aria-hidden="true"></i></li>
+              </ul>
+            </article>
+            <article class="donut-group" aria-labelledby="people-title">
+              <h3 id="people-title" class="visually-hidden">Personnes accueillies en 2025-2026</h3>
+              <div class="donut-chart people-chart" role="img" aria-label="1,4 million de personnes accueillies en 2025-2026, soit environ 100 000 de plus que les 1,3 million de la campagne précédente.">
+                <div class="donut-hole"><strong>Personnes accueillies</strong><span>1,4 M</span><small>en 2025-2026</small></div>
+              </div>
+              <ul class="donut-legend">
+                <li><span>Campagne 2024-2025</span><strong>1,3 M</strong><i class="legend-swatch swatch-blue" aria-hidden="true"></i></li>
+                <li><span>Personnes supplémentaires</span><strong>+100 000</strong><i class="legend-swatch swatch-yellow" aria-hidden="true"></i></li>
+              </ul>
+            </article>
+          </div>
+          <div class="data-extra-charts">
+            <article class="chart-panel meals-history">
+              <h3>Les repas distribués, de 1985 à aujourd’hui</h3>
+              <p>Le nombre de repas servis à chaque campagne a fortement progressé.</p>
+              <div class="bar-chart" role="img" aria-label="Comparaison des repas distribués : 8,5 millions en 1985, 161 millions en 2024-2025 et 186 millions en 2025-2026.">
+                <div class="bar-row"><span class="bar-label">1985</span><div class="bar-track"><span class="bar-fill" style="--bar-size:4.6%"></span></div><strong>8,5 M</strong></div>
+                <div class="bar-row"><span class="bar-label">2024-2025</span><div class="bar-track"><span class="bar-fill" style="--bar-size:86.6%"></span></div><strong>161 M</strong></div>
+                <div class="bar-row"><span class="bar-label">2025-2026</span><div class="bar-track"><span class="bar-fill is-current" style="--bar-size:100%"></span></div><strong>186 M</strong></div>
+              </div>
+            </article>
+            <article class="chart-panel">
+              <h3>La mobilisation des bénévoles</h3>
+              <p>Réguliers et ponctuels, sur deux campagnes.</p>
+              <div class="stacked-chart" role="img" aria-label="En 2024-2025 : 78 000 bénévoles réguliers et 30 000 bénévoles occasionnels. En 2025-2026 : 80 000 bénévoles réguliers et 31 300 bénévoles ponctuels.">
+                <div class="stacked-row">
+                  <div class="stacked-row-label"><span>2024-2025</span><strong>108 000</strong></div>
+                  <div class="stacked-track"><span class="stacked-fill" style="--total-size:97%;--regular-share:72.2%"></span></div>
+                </div>
+                <div class="stacked-row">
+                  <div class="stacked-row-label"><span>2025-2026</span><strong>111 300</strong></div>
+                  <div class="stacked-track"><span class="stacked-fill is-current" style="--total-size:100%;--regular-share:71.9%"></span></div>
+                </div>
+              </div>
+              <div class="chart-legend"><span><i class="legend-swatch swatch-blue" aria-hidden="true"></i>Réguliers</span><span><i class="legend-swatch swatch-yellow" aria-hidden="true"></i>Ponctuels / occasionnels</span></div>
+            </article>
+            <article class="chart-panel">
+              <h3>Les repas servis en Île-de-France</h3>
+              <p>Sur les 161 millions de repas distribués en 2024-2025.</p>
+              <div class="region-chart" role="img" aria-label="29,5 millions de repas ont été servis en Île-de-France, soit environ 18,3 % des 161 millions de repas nationaux en 2024-2025.">
+                <div class="region-track"><span class="region-fill"></span></div>
+                <div class="region-labels"><strong>29,5 M · Île-de-France</strong><span>131,5 M · autres régions</span></div>
+                <p class="region-share">18,3&nbsp;% des repas nationaux</p>
+              </div>
+            </article>
+          </div>
+          <p class="data-footnote">La taille des parts représente la valeur de la campagne 2024-2025 et l’augmentation jusqu’au total 2025-2026. Totaux arrondis.</p>
+          <div class="data-section">
+            <h3>Une mobilisation sur tout le territoire</h3>
+            <p class="data-period">Campagne 2025-2026</p>
+            <div class="stat-grid">
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><strong>80 000</strong><span>bénévoles réguliers</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20a6 6 0 0 1 12 0m1-5a5 5 0 0 1 5 5"></path></svg><strong>31 300</strong><span>bénévoles ponctuels</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><strong>2 275</strong><span>lieux d’accueil</span></article>
+            </div>
+          </div>
+          <div class="data-section">
+            <h3>Repères des campagnes précédentes</h3>
+            <p class="data-period">Campagne 2024-2025</p>
+            <div class="stat-grid">
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><strong>78 000</strong><span>bénévoles réguliers</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20a6 6 0 0 1 12 0m1-5a5 5 0 0 1 5 5"></path></svg><strong>30 000</strong><span>bénévoles occasionnels</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V4h8v3m-13 5h18m-11 0v2h4v-2"></path></svg><strong>101</strong><span>chantiers d’insertion</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M5 21a7 7 0 0 1 14 0m-9-13h4"></path></svg><strong>128 000</strong><span>enfants de 0 à 3 ans accompagnés</span></article>
+            </div>
+          </div>
+          <div class="data-section">
+            <h3>L’action des Restos en Île-de-France</h3>
+            <p class="data-period">Campagne 2024-2025</p>
+            <div class="stat-grid">
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0Zm2-4 2-3m4 3V3m4 4 2-3"></path></svg><strong>29,5 M</strong><span>repas servis</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><strong>211</strong><span>lieux d’accueil</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20a6 6 0 0 1 12 0m1-5a5 5 0 0 1 5 5"></path></svg><strong>10 605</strong><span>bénévoles</span></article>
+            </div>
+          </div>
+          <div class="data-section data-context">
+            <h3>La précarité dans la durée</h3>
+            <div class="stat-grid">
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0Zm2-4 2-3m4 3V3m4 4 2-3"></path></svg><strong>8,5 M</strong><span>repas servis lors de la première campagne, en 1985</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20a6 6 0 0 1 12 0m1-5a5 5 0 0 1 5 5"></path></svg><strong>&gt;5 M</strong><span>de personnes accueillies entre 2018 et 2025</span></article>
+              <article class="stat-card"><svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"></path></svg><strong>40 %</strong><span>des personnes aidées sont aussi concernées par la précarité résidentielle</span></article>
+            </div>
+          </div>
+          <div class="data-sources">
+            <h3>Sources des chiffres</h3>
+            <ul>
+              <li><a href="https://www.restosducoeur.org/wp-content/uploads/2016/04/restos_ra-essentiels-25_26-bd.pdf" target="_blank" rel="noopener noreferrer">Rapport annuel des Restos du Cœur 2025-2026</a></li>
+              <li><a href="https://www.journaldeleconomie.fr/?p=50397" target="_blank" rel="noopener noreferrer">Journal de l’Économie : bilan 2025-2026</a></li>
+              <li><a href="https://www.banquedesterritoires.fr/precarite-alimentaire-les-restos-du-coeur-ont-accueilli-55-millions-de-personnes-entre-2018-et-2025" target="_blank" rel="noopener noreferrer">Banque des Territoires : précarité résidentielle et personnes accueillies</a></li>
+            </ul>
+            <p>Pour les repas 2024-2025, nous retenons 161 millions selon les chiffres associatifs; certains rapports externes indiquent 163 millions.</p>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>Crédits : Jesselin Yema, Nathan Chupin et Nicolas Venant</p>
+        <p>Webdoc étudiant, indépendant de l’association.</p>
+      </footer>
+    </div>
+  </body>
+</html>

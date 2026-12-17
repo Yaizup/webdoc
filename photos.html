@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#98142a" />
+    <meta name="description" content="Galerie photo du webdocumentaire Du don à l’assiette." />
+    <title>Photos — Du don à l’assiette</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="site">
+      <header class="top">
+        <a class="brand" href="./index.html">
+          <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.1 5c2.1 0 3.9 1.2 5.9 3.4C14 6.2 15.8 5 17.9 5c3.3 0 5.1 3.4 3.7 6.7C19.5 16.4 12 21 12 21z" /></svg>
+          <span>Du don à l’assiette</span>
+        </a>
+        <nav class="navigation" aria-label="Navigation du webdoc">
+          <a href="./index.html">Accueil</a>
+          <a href="./articles.html">Articles</a>
+          <a href="./statistiques.html">Statistiques</a>
+          <a href="./photos.html" aria-current="page">Photos</a>
+          <a href="./medias.html">Vidéo &amp; audio</a>
+        </nav>
+      </header>
+      <main>
+        <section class="page card photos-page" id="photos">
+          <div class="gallery-heading">
+            <p class="section-kicker">En images</p>
+            <h2>Au cœur du centre</h2>
+            <p class="lead">Des gestes, des rencontres et les coulisses de la solidarité.</p>
+          </div>
+          <div class="gallery" role="region" aria-label="Galerie photo" aria-roledescription="carrousel">
+            <div class="gallery-topline"><span>Galerie du reportage</span><span>06 images</span></div>
+            <div class="gallery-stage">
+              <span class="gallery-count" aria-live="polite"><span class="current-photo">1</span> / <span class="total-photos">6</span></span>
+              <button class="gallery-arrow gallery-previous" type="button" aria-label="Photo précédente">‹</button>
+              <figure class="gallery-slide is-active" data-slide="0">
+                <button type="button" class="photo-button" data-photo="0" aria-label="Agrandir la photo 1"><span class="placeholder">Photo du reportage à ajouter</span></button>
+                <figcaption>Photo 01 <span>— légende à compléter</span></figcaption>
+              </figure>
+              <figure class="gallery-slide" data-slide="1" hidden>
+                <button type="button" class="photo-button" data-photo="1" aria-label="Agrandir la photo 2"><span class="placeholder">Photo du reportage à ajouter</span></button>
+                <figcaption>Photo 02 <span>— légende à compléter</span></figcaption>
+              </figure>
+              <figure class="gallery-slide" data-slide="2" hidden>
+                <button type="button" class="photo-button" data-photo="2" aria-label="Agrandir la photo 3"><span class="placeholder">Photo du reportage à ajouter</span></button>
+                <figcaption>Photo 03 <span>— légende à compléter</span></figcaption>
+              </figure>
+              <figure class="gallery-slide" data-slide="3" hidden>
+                <button type="button" class="photo-button" data-photo="3" aria-label="Agrandir la photo 4"><span class="placeholder">Photo du reportage à ajouter</span></button>
+                <figcaption>Photo 04 <span>— légende à compléter</span></figcaption>
+              </figure>
+              <figure class="gallery-slide" data-slide="4" hidden>
+                <button type="button" class="photo-button" data-photo="4" aria-label="Agrandir la photo 5"><span class="placeholder">Photo du reportage à ajouter</span></button>
+                <figcaption>Photo 05 <span>— légende à compléter</span></figcaption>
+              </figure>
+              <figure class="gallery-slide" data-slide="5" hidden>
+                <button type="button" class="photo-button" data-photo="5" aria-label="Agrandir la photo 6"><span class="placeholder">Photo du reportage à ajouter</span></button>
+                <figcaption>Photo 06 <span>— légende à compléter</span></figcaption>
+              </figure>
+              <button class="gallery-arrow gallery-next" type="button" aria-label="Photo suivante">›</button>
+            </div>
+            <div class="gallery-thumbnails" role="group" aria-label="Choisir une photo">
+              <button class="gallery-thumb is-active" type="button" aria-label="Afficher la photo 1 : collecte" aria-current="true" data-go-to="0"><span class="thumb-image"><b>01</b></span><span class="thumb-label">Collecte</span></button>
+              <button class="gallery-thumb" type="button" aria-label="Afficher la photo 2 : tri" data-go-to="1"><span class="thumb-image"><b>02</b></span><span class="thumb-label">Tri</span></button>
+              <button class="gallery-thumb" type="button" aria-label="Afficher la photo 3 : préparation" data-go-to="2"><span class="thumb-image"><b>03</b></span><span class="thumb-label">Préparation</span></button>
+              <button class="gallery-thumb" type="button" aria-label="Afficher la photo 4 : accueil" data-go-to="3"><span class="thumb-image"><b>04</b></span><span class="thumb-label">Accueil</span></button>
+              <button class="gallery-thumb" type="button" aria-label="Afficher la photo 5 : distribution" data-go-to="4"><span class="thumb-image"><b>05</b></span><span class="thumb-label">Distribution</span></button>
+              <button class="gallery-thumb" type="button" aria-label="Afficher la photo 6 : équipe" data-go-to="5"><span class="thumb-image"><b>06</b></span><span class="thumb-label">Équipe</span></button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>Crédits : Jesselin Yema, Nathan Chupin et Nicolas Venant</p>
+        <p>Webdoc étudiant, indépendant de l’association.</p>
+      </footer>
+      <dialog class="lightbox" aria-label="Photo agrandie">
+        <div class="lightbox-content">
+          <div class="lightbox-image placeholder">Photo à insérer</div>
+          <p class="lightbox-caption"></p>
+          <button type="button" class="close-button">Fermer</button>
+        </div>
+      </dialog>
+    </div>
+  </body>
+</html>

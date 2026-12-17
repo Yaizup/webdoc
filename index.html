@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#98142a" />
+    <meta name="description" content="Découvrez le parcours d’un don aux Restos du Cœur, de la collecte à la distribution, à travers un webdocumentaire étudiant." />
+    <title>Du don à l’assiette — Webdocumentaire</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="site">
+      <header class="top">
+        <a class="brand" href="./index.html">
+          <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.1 5c2.1 0 3.9 1.2 5.9 3.4C14 6.2 15.8 5 17.9 5c3.3 0 5.1 3.4 3.7 6.7C19.5 16.4 12 21 12 21z" />
+          </svg>
+          <span>Du don à l’assiette</span>
+        </a>
+        <nav class="navigation" aria-label="Navigation du webdoc">
+          <a href="./index.html" aria-current="page">Accueil</a>
+          <a href="./articles.html">Articles</a>
+          <a href="./statistiques.html">Statistiques</a>
+          <a href="./photos.html">Photos</a>
+          <a href="./medias.html">Vidéo &amp; audio</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="page" id="accueil">
+          <div class="hero">
+            <div class="hero-content">
+              <p class="eyebrow">Webdocumentaire · Les Restos du Cœur</p>
+              <h1>Du don à<br /><em>l’assiette</em></h1>
+              <p class="intro">Comment un don devient-il un repas ? Nous avons suivi le fonctionnement d’un centre des Restos du Cœur, de la collecte à la distribution, en donnant la parole à celles et ceux qui le font vivre.</p>
+              <div class="hero-actions">
+                <a class="hero-link hero-link-primary" href="./articles.html">Explorer le reportage <span aria-hidden="true">→</span></a>
+                <a class="hero-link hero-link-secondary" href="./photos.html">Voir les photos</a>
+              </div>
+            </div>
+            <svg class="hero-heart" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.1 5c2.1 0 3.9 1.2 5.9 3.4C14 6.2 15.8 5 17.9 5c3.3 0 5.1 3.4 3.7 6.7C19.5 16.4 12 21 12 21z" />
+            </svg>
+          </div>
+
+          <section class="card">
+            <h2>Le chemin d’un don</h2>
+            <p class="lead">Suivez les quatre étapes, ou ouvrez directement le format qui vous intéresse dans le menu.</p>
+            <div class="steps" role="tablist" aria-label="Étapes du parcours d’un don">
+              <button class="step-button is-active" type="button" role="tab" aria-selected="true" data-step="0"><b>1</b>Collecte</button>
+              <button class="step-button" type="button" role="tab" aria-selected="false" data-step="1"><b>2</b>Tri et stockage</button>
+              <button class="step-button" type="button" role="tab" aria-selected="false" data-step="2"><b>3</b>Inscription et accueil</button>
+              <button class="step-button" type="button" role="tab" aria-selected="false" data-step="3"><b>4</b>Distribution</button>
+            </div>
+            <div class="step-detail" role="tabpanel" aria-live="polite">
+              <h3>Collecte</h3>
+              <p>Dons des particuliers, collectes en magasin, partenaires. </p>
+            </div>
+          </section>
+
+          <div class="home-stories">
+            <section class="story-section story-light">
+              <div class="story-inner story-layout">
+                <div class="story-copy">
+                  <div class="story-heading"><span class="story-number">01</span><h2>Pourquoi viennent-ils aux Restos&nbsp;?</h2></div>
+                  <p>Les personnes poussent la porte du centre lorsque leur budget ne suffit plus à couvrir les dépenses essentielles. Une baisse de revenus, des charges trop lourdes, des études sans ressources suffisantes ou une séparation peuvent fragiliser un foyer.</p>
+                  <p>Étudiants, familles monoparentales, personnes seules ou ménages confrontés à une perte d’emploi : la précarité peut toucher des profils très différents.</p>
+                </div>
+                <div class="story-image-slot" role="img" aria-label="Emplacement réservé à une photo du webdocumentaire">
+                  <span>Photo du webdoc à ajouter</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="story-section story-dark">
+              <div class="story-inner story-layout services-layout">
+                <div class="story-image-slot" role="img" aria-label="Emplacement réservé à une photo du webdocumentaire">
+                  <span>Photo du webdoc à ajouter</span>
+                </div>
+                <div class="story-copy">
+                  <div class="story-heading"><span class="story-number">02</span><h2>Ce que proposent les Restos du Cœur</h2></div>
+                  <p>Au-delà de l’aide alimentaire, les équipes orientent les personnes vers différents soutiens, selon leurs besoins et les services disponibles dans leur centre.</p>
+                  <ul class="service-list">
+                    <li><strong>Aide alimentaire</strong><span>Des denrées pour répondre aux besoins du quotidien.</span></li>
+                    <li><strong>Soutien à l’emploi</strong><span>Un accompagnement vers l’activité et l’autonomie.</span></li>
+                    <li><strong>Vêtements</strong><span>Des vêtements peuvent être proposés selon les besoins.</span></li>
+                    <li><strong>Aide aux bébés</strong><span>Une aide alimentaire dédiée aux tout-petits et à leurs parents.</span></li>
+                  </ul>
+                  <p class="story-note">L’accompagnement proposé peut varier d’un lieu d’accueil à l’autre.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="story-section story-light">
+              <div class="story-inner story-layout">
+                <div class="story-copy">
+                  <div class="story-heading"><span class="story-number">03</span><h2>Avant l’arrivée des demandeurs</h2></div>
+                  <p>Avant l’ouverture, les bénévoles préparent le centre et organisent la distribution. Ce travail en amont permet d’accueillir chacun dans un espace prêt et de rendre les denrées accessibles.</p>
+                  <ol class="prep-list">
+                    <li><b>1</b><span><strong>Trier</strong> les produits et vérifier les stocks.</span></li>
+                    <li><b>2</b><span><strong>Préparer</strong> l’espace d’accueil et les denrées disponibles.</span></li>
+                    <li><b>3</b><span><strong>Se répartir</strong> les rôles pour recevoir les personnes.</span></li>
+                  </ol>
+                  <p class="story-note">L’organisation précise dépend de chaque centre et des arrivages.</p>
+                </div>
+                <div class="story-image-slot" role="img" aria-label="Emplacement réservé à une photo du webdocumentaire">
+                  <span>Photo du webdoc à ajouter</span>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <p>Crédits : Jesselin Yema, Nathan Chupin et Nicolas Venant</p>
+        <p>Webdoc étudiant, indépendant de l’association.</p>
+      </footer>
+
+
+    </div>
+  </body>
+</html>

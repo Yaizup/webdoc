@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#98142a" />
+    <meta name="description" content="Les articles du webdocumentaire Du don à l’assiette sur les Restos du Cœur." />
+    <title>Articles — Du don à l’assiette</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="site">
+      <header class="top">
+        <a class="brand" href="./index.html">
+          <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.1 5c2.1 0 3.9 1.2 5.9 3.4C14 6.2 15.8 5 17.9 5c3.3 0 5.1 3.4 3.7 6.7C19.5 16.4 12 21 12 21z" /></svg>
+          <span>Du don à l’assiette</span>
+        </a>
+        <nav class="navigation" aria-label="Navigation du webdoc">
+          <a href="./index.html">Accueil</a>
+          <a href="./articles.html" aria-current="page">Articles</a>
+          <a href="./statistiques.html">Statistiques</a>
+          <a href="./photos.html">Photos</a>
+          <a href="./medias.html">Vidéo &amp; audio</a>
+        </nav>
+      </header>
+      <main>
+        <section class="page reportage" id="articles">
+          <h2>Le reportage</h2>
+          <div class="article-tabs" role="tablist" aria-label="Articles du reportage">
+            <button type="button" class="article-tab is-active" role="tab" aria-selected="true" data-article="0">Synthèse</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="1">Portrait</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="2">Entretien</button>
+            <button type="button" class="article-tab" role="tab" aria-selected="false" data-article="3">Citation / infographie</button>
+          </div>
+          <article class="article-content" aria-live="polite">
+            <p class="author">Par [Prénom Nom 1]</p>
+            <h3>[Titre de l’article de synthèse]</h3>
+            <p>[Texte de l’article à rédiger : un article personnel par membre du groupe.]</p>
+            <p>[Citez vos sources et distinguez clairement les faits des propos recueillis.]</p>
+          </article>
+          <h3 class="more-title">Pour aller plus loin</h3>
+          <ul class="links">
+            <li><a href="https://www.restosducoeur.org" target="_blank" rel="noopener noreferrer">Site officiel des Restos du Cœur</a></li>
+            <li><a href="https://fr.wikipedia.org/wiki/Restos_du_C%C5%93ur" target="_blank" rel="noopener noreferrer">Les Restos du Cœur sur Wikipédia</a></li>
+          </ul>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>Crédits : Jesselin Yema, Nathan Chupin et Nicolas Venant</p>
+        <p>Webdoc étudiant, indépendant de l’association.</p>
+      </footer>
+    </div>
+  </body>
+</html>
