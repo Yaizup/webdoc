@@ -7,9 +7,9 @@ const photoCaptions = [...document.querySelectorAll(".gallery figcaption")];
 const gallerySlides = [...document.querySelectorAll(".gallery-slide")];
 const galleryThumbs = [...document.querySelectorAll(".gallery-thumb")];
 const currentPhoto = document.querySelector(".current-photo");
-const members = ["[Prénom Nom 1]", "[Prénom Nom 2]", "[Prénom Nom 3]", "[Prénom Nom 4]"];
+const members = ["Jesselin Yema", "[Prénom Nom 2]", "[Prénom Nom 3]", "[Prénom Nom 4]"];
 const articleTitles = [
-  "[Titre de l’article de synthèse]",
+  "Comment s’inscrire pour demander une aide alimentaire ?",
   "[Titre du portrait d’un bénévole]",
   "[Titre de l’entretien]",
   "[Titre du 4e angle]",
