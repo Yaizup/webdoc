@@ -1,16 +1,29 @@
 const stepButtons = [...document.querySelectorAll(".step-button")];
 const stepDetail = document.querySelector(".step-detail");
 const articleTabs = [...document.querySelectorAll(".article-tab")];
-const articleContent = document.querySelector(".article-content");
+const articleContent = document.querySelector(".registration-content");
+const portraitContent = document.querySelector(".portrait-content");
 const dialog = document.querySelector(".lightbox");
 const photoCaptions = [...document.querySelectorAll(".gallery figcaption")];
 const gallerySlides = [...document.querySelectorAll(".gallery-slide")];
 const galleryThumbs = [...document.querySelectorAll(".gallery-thumb")];
 const currentPhoto = document.querySelector(".current-photo");
-const members = ["Jesselin Yema", "[Prénom Nom 2]", "[Prénom Nom 3]", "[Prénom Nom 4]"];
+const members = ["Jesselin Yema, étudiant en 2e année de BUT MMI, IUT de l’Université Gustave Eiffel · 17 décembre 2026", "Nathan Chupin", "[Prénom Nom 3]", "[Prénom Nom 4]"];
+const mobileNavigation = document.querySelector("details[data-mobile-navigation]");
+
+if (mobileNavigation) {
+  const mobileViewport = window.matchMedia("(max-width: 760px)");
+  const updateMobileNavigation = () => {
+    mobileNavigation.open = !mobileViewport.matches;
+  };
+
+  updateMobileNavigation();
+  mobileViewport.addEventListener("change", updateMobileNavigation);
+}
+
 const articleTitles = [
-  "Comment s’inscrire pour demander une aide alimentaire ?",
-  "[Titre du portrait d’un bénévole]",
+  "Comment s’inscrire en tant que demandeur d’aide",
+  "Yassine, bénévole aux Restos du Cœur : « On crée du lien humain »",
   "[Titre de l’entretien]",
   "[Titre du 4e angle]",
 ];
@@ -84,16 +97,28 @@ if (stepButtons.length && stepDetail) {
 }
 
 if (articleTabs.length && articleContent) {
-  articleTabs.forEach((button) => {
-    button.addEventListener("click", () => {
-      const index = Number(button.dataset.article);
-      articleTabs.forEach((item, itemIndex) => {
-        const selected = itemIndex === index;
-        item.classList.toggle("is-active", selected);
-        item.setAttribute("aria-selected", String(selected));
-      });
+  function selectArticle(index) {
+    const isPortrait = index === 1;
+    portraitContent.hidden = !isPortrait;
+    articleContent.hidden = isPortrait;
+    articleTabs.forEach((item, itemIndex) => {
+      const selected = itemIndex === index;
+      item.classList.toggle("is-active", selected);
+      item.setAttribute("aria-selected", String(selected));
+    });
+    if (!isPortrait) {
       articleContent.querySelector(".author").textContent = `Par ${members[index]}`;
       articleContent.querySelector("h3").textContent = articleTitles[index];
+    }
+  }
+
+  articleTabs.forEach((button) => {
+    button.addEventListener("click", () => {
+      selectArticle(Number(button.dataset.article));
     });
   });
+
+  const requestedArticle = new URLSearchParams(window.location.search).get("article");
+  const requestedTab = articleTabs.find((button) => button.dataset.article === requestedArticle);
+  if (requestedTab) selectArticle(Number(requestedArticle));
 }

@@ -6,26 +6,45 @@
     <meta name="theme-color" content="#98142a" />
     <meta name="description" content="Les chiffres clés du parcours du don et de l’action des Restos du Cœur." />
     <title>Statistiques — Du don à l’assiette</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./styles.css" />
-    <script src="./script.js" defer></script>
+    <script src="./js/script.js" defer></script>
   </head>
-  <body>
-    <div class="site">
-      <header class="top">
-        <a class="brand" href="./index.html">
-          <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.1 5c2.1 0 3.9 1.2 5.9 3.4C14 6.2 15.8 5 17.9 5c3.3 0 5.1 3.4 3.7 6.7C19.5 16.4 12 21 12 21z" /></svg>
-          <span>Du don à l’assiette</span>
+  <body class="min-w-[320px] min-h-screen m-0 bg-[#fffaf7] text-[#271d1d] leading-[1.65] antialiased [font-family:-apple-system,BlinkMacSystemFont,'Segoe_UI',sans-serif] [font-synthesis:none] [text-rendering:optimizeLegibility]">
+    <div class="flex min-h-screen flex-col">
+      <header class="sticky top-0 z-[5] flex items-center justify-between gap-[18px] border-b border-white/10 bg-[rgb(111_15_34_/_96%)] px-[clamp(20px,5vw,72px)] py-3 shadow-[0_5px_24px_rgb(49_26_22_/_12%)] backdrop-blur-[16px] max-[760px]:flex-row max-[760px]:gap-3 max-[760px]:px-[18px]">
+        <a href="./index.html" class="inline-flex shrink-0 items-center gap-2.5 font-extrabold tracking-[-.035em] text-[#f8f7ef] no-underline">
+          <img class="block w-[clamp(140px,16vw,190px)] max-h-14 object-contain" src="./logo.png" alt="Du don à l’assiette" />
         </a>
-        <nav class="navigation" aria-label="Navigation du webdoc">
-          <a href="./index.html">Accueil</a>
-          <a href="./articles.html">Articles</a>
-          <a href="./statistiques.html" aria-current="page">Statistiques</a>
-          <a href="./photos.html">Photos</a>
-          <a href="./medias.html">Vidéo &amp; audio</a>
-        </nav>
+        <details open data-mobile-navigation class="group relative flex-1 max-[760px]:flex-none">
+          <summary class="hidden min-h-11 cursor-pointer list-none items-center gap-2 rounded-lg border border-white/40 px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 group-open:border-white/60 group-open:bg-white/15 focus-visible:outline-[3px] focus-visible:outline-[#ffd166] focus-visible:outline-offset-2 max-[760px]:flex [&::-webkit-details-marker]:hidden">
+            <span class="group-open:hidden">Menu</span><span class="hidden group-open:inline">Fermer</span>
+            <svg aria-hidden="true" class="h-4 w-4 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg aria-hidden="true" class="hidden h-4 w-4 group-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m6 6 12 12M18 6 6 18" />
+            </svg>
+          </summary>
+          <nav class="navigation flex flex-wrap justify-end gap-4 max-[760px]:absolute max-[760px]:right-0 max-[760px]:top-[calc(100%+14px)] max-[760px]:z-10 max-[760px]:w-[min(290px,calc(100vw-32px))] max-[760px]:flex-col max-[760px]:items-stretch max-[760px]:justify-start max-[760px]:gap-1 max-[760px]:rounded-[14px] max-[760px]:border max-[760px]:border-[#f0e5e1] max-[760px]:bg-white max-[760px]:p-2 max-[760px]:shadow-[0_16px_38px_rgb(46_20_23_/_18%)] max-[760px]:hidden group-open:max-[760px]:flex" aria-label="Navigation du webdoc">
+          <a href="./index.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Accueil</a>
+          <details class="navigation-dropdown">
+            <summary class="navigation-dropdown-toggle max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-bold max-[760px]:!text-[#403a38]">Articles<span class="navigation-chevron" aria-hidden="true"></span></summary>
+            <div class="navigation-dropdown-menu">
+              <a class="navigation-menu-article" href="./articles.html?article=0#articles">Inscription</a>
+              <a href="./articles.html?article=1#articles">Portrait</a>
+              <a href="./articles.html?article=2#articles">Entretien</a>
+              <a href="./articles.html?article=3#articles">Citation / infographie</a>
+            </div>
+          </details>
+          <a href="./statistiques.html" aria-current="page" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38] max-[760px]:aria-[current=page]:!font-bold max-[760px]:aria-[current=page]:!text-[#98142a]">Statistiques</a>
+          <a href="./photos.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Photos</a>
+          <a href="./medias.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Vidéo &amp; audio</a>
+          </nav>
+        </details>
       </header>
       <main>
-        <section class="page card data-visualization" id="statistiques">
+        <section class="page card data-visualization w-[min(100%_-_40px,1080px)] mx-auto my-[46px] border border-[#f0e5e1] rounded-[26px] bg-white p-[clamp(26px,5vw,54px)] shadow-[0_20px_55px_rgb(67_30_25_/_8%)] max-[760px]:w-[min(100%_-_28px,1080px)] max-[760px]:my-6 max-[760px]:rounded-[20px] max-[760px]:px-5 max-[760px]:py-[26px]" id="statistiques">
           <header class="data-intro">
             <p class="section-kicker">Campagne 2025-2026</p>
             <h2>La solidarité face à une demande record</h2>
@@ -136,9 +155,9 @@
           </div>
         </section>
       </main>
-      <footer class="footer">
-        <p>Crédits : Jesselin Yema, Nathan Chupin et Nicolas Venant</p>
-        <p>Webdoc étudiant, indépendant de l’association.</p>
+      <footer class="mt-16 grid gap-1 bg-[#261b1c] p-6 text-center text-[.9rem] text-[rgb(255_255_255_/_78%)]">
+        <p class="m-0">Crédits : Jesselin Yema, Nathan Chupin et Nicolas Venant</p>
+        <p class="m-0">Webdoc étudiant, indépendant de l’association.</p>
       </footer>
     </div>
   </body>
