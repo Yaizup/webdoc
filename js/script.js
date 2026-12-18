@@ -36,8 +36,12 @@ const stepDescriptions = [
 const stepTitles = ["Collecte", "Tri et stockage", "Inscription et accueil", "Distribution"];
 
 if (gallerySlides.length && currentPhoto) {
+  const lightboxImage = dialog.querySelector(".lightbox-image");
+  let activePhotoIndex = 0;
+
   function showPhoto(index) {
     const selectedIndex = (index + gallerySlides.length) % gallerySlides.length;
+    activePhotoIndex = selectedIndex;
     gallerySlides.forEach((slide, slideIndex) => {
       const selected = slideIndex === selectedIndex;
       slide.hidden = !selected;
@@ -55,6 +59,15 @@ if (gallerySlides.length && currentPhoto) {
     currentPhoto.textContent = String(selectedIndex + 1);
   }
 
+  function showLightbox(index) {
+    showPhoto(index);
+    const image = gallerySlides[activePhotoIndex].querySelector("img");
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+    dialog.querySelector(".lightbox-caption").textContent = photoCaptions[activePhotoIndex].textContent;
+    if (!dialog.open) dialog.showModal();
+  }
+
   document.querySelector(".gallery-previous").addEventListener("click", () => {
     const activeIndex = gallerySlides.findIndex((slide) => !slide.hidden);
     showPhoto(activeIndex - 1);
@@ -69,13 +82,23 @@ if (gallerySlides.length && currentPhoto) {
 
   document.querySelectorAll(".photo-button").forEach((button) => {
     button.addEventListener("click", () => {
-      const caption = photoCaptions[Number(button.dataset.photo)].textContent;
-      dialog.querySelector(".lightbox-caption").textContent = caption;
-      dialog.showModal();
+      showLightbox(Number(button.dataset.photo));
     });
   });
 
-  dialog.querySelector(".close-button").addEventListener("click", () => dialog.close());
+  dialog.querySelector(".lightbox-previous").addEventListener("click", () => showLightbox(activePhotoIndex - 1));
+  dialog.querySelector(".lightbox-next").addEventListener("click", () => showLightbox(activePhotoIndex + 1));
+  dialog.querySelector(".lightbox-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      showLightbox(activePhotoIndex - 1);
+    }
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      showLightbox(activePhotoIndex + 1);
+    }
+  });
   dialog.addEventListener("click", (event) => {
     if (event.target === dialog) dialog.close();
   });
