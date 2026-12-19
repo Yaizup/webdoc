@@ -102,7 +102,7 @@ if (gallerySlides.length && currentPhoto) {
 if (articleTabs.length && articleContent) {
   function selectArticle(index) {
     const isPortrait = index === 1;
-    const isAffluence = index === 4;
+    const isAffluence = index === 2;
     portraitContent.hidden = !isPortrait;
     affluenceContent.hidden = !isAffluence;
     articleContent.hidden = isPortrait || isAffluence;
