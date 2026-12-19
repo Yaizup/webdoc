@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#98142a" />
     <meta name="description" content="Galerie photo du webdocumentaire Du don à l’assiette." />
-    <title>Galerie — Du don à l’assiette</title>
+    <title>Galerie</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./css/styles.css" />
     <script src="./js/script.js" defer></script>
@@ -51,9 +51,9 @@
             <p class="lead">Des gestes, des rencontres et les coulisses de la solidarité.</p>
           </div>
           <div role="region" aria-label="Galerie photo" aria-roledescription="carrousel" class="gallery">
-            <div class="gallery-topline"><span>Galerie du reportage</span><span>12 images</span></div>
+            <div class="gallery-topline"><span>Galerie du reportage</span><span>14 images</span></div>
             <div class="gallery-stage">
-              <span aria-live="polite" class="gallery-count"><span class="current-photo">1</span> / <span class="total-photos">12</span></span>
+              <span aria-live="polite" class="gallery-count"><span class="current-photo">1</span> / <span class="total-photos">14</span></span>
               <button class="gallery-arrow gallery-previous" type="button" aria-label="Photo précédente"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg></button>
               <figure data-slide="0" class="gallery-slide is-active">
                 <button type="button" data-photo="0" aria-label="Agrandir la photo 1 : préparation des denrées" class="photo-button"><img src="./media/IMG_0933.jpg" alt="Une bénévole prépare des denrées sur les étagères du centre."></button>
@@ -103,6 +103,14 @@
                 <button type="button" data-photo="11" aria-label="Agrandir la photo 12 : Yassine lors d’une collecte" class="photo-button"><img src="./media/yassine.jpg" alt="Yassine présente des denrées alimentaires collectées."></button>
                 <figcaption>Photo 12 <span>— Yassine lors d’une collecte</span></figcaption>
               </figure>
+              <figure data-slide="12" hidden class="gallery-slide">
+                <button type="button" data-photo="12" aria-label="Agrandir la photo 13 : collecte alimentaire avec le camion" class="photo-button"><img src="./media/IMG_0907.jpg" alt="Des bénévoles chargent des dons alimentaires lors d’une collecte avec le camion."></button>
+                <figcaption>Photo 13 <span>— collecte alimentaire avec le camion</span></figcaption>
+              </figure>
+              <figure data-slide="13" hidden class="gallery-slide">
+                <button type="button" data-photo="13" aria-label="Agrandir la photo 14 : tri des denrées alimentaires" class="photo-button"><img src="./media/trisemoule.png" alt="Des bénévoles trient des denrées alimentaires avant leur distribution."></button>
+                <figcaption>Photo 14 <span>— tri des denrées alimentaires</span></figcaption>
+              </figure>
               <button type="button" aria-label="Photo suivante" class="gallery-arrow gallery-next"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button>
             </div>
             <div role="group" aria-label="Choisir une photo" class="gallery-thumbnails">
@@ -118,6 +126,8 @@
               <button type="button" aria-label="Afficher la photo 10 : tri des denrées" data-go-to="9" class="gallery-thumb"><span class="thumb-image"><img src="./media/tri.png" alt="" /><b>10</b></span><span class="thumb-label">Tri</span></button>
               <button type="button" aria-label="Afficher la photo 11 : bénévoles au centre" data-go-to="10" class="gallery-thumb"><span class="thumb-image"><img src="./media/benevoles_phtoto.png" alt="" /><b>11</b></span><span class="thumb-label">Bénévoles</span></button>
               <button type="button" aria-label="Afficher la photo 12 : Yassine lors d’une collecte" data-go-to="11" class="gallery-thumb"><span class="thumb-image"><img src="./media/yassine.jpg" alt="" /><b>12</b></span><span class="thumb-label">Yassine</span></button>
+              <button type="button" aria-label="Afficher la photo 13 : collecte alimentaire avec le camion" data-go-to="12" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0907.jpg" alt="" /><b>13</b></span><span class="thumb-label">Collecte</span></button>
+              <button type="button" aria-label="Afficher la photo 14 : tri des denrées alimentaires" data-go-to="13" class="gallery-thumb"><span class="thumb-image"><img src="./media/trisemoule.png" alt="" /><b>14</b></span><span class="thumb-label">Tri alimentaire</span></button>
             </div>
           </div>
         </section>
