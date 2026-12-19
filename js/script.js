@@ -1,8 +1,7 @@
-const stepButtons = [...document.querySelectorAll(".step-button")];
-const stepDetail = document.querySelector(".step-detail");
 const articleTabs = [...document.querySelectorAll(".article-tab")];
 const articleContent = document.querySelector(".registration-content");
 const portraitContent = document.querySelector(".portrait-content");
+const affluenceContent = document.querySelector(".affluence-content");
 const dialog = document.querySelector(".lightbox");
 const photoCaptions = [...document.querySelectorAll(".gallery figcaption")];
 const gallerySlides = [...document.querySelectorAll(".gallery-slide")];
@@ -27,14 +26,6 @@ const articleTitles = [
   "[Titre de l’entretien]",
   "[Titre du 4e angle]",
 ];
-const stepDescriptions = [
-  "Dons des particuliers, collectes en magasin, partenaires. [à compléter avec votre tournage]",
-  "Les denrées sont triées, contrôlées et stockées par les bénévoles. [à compléter]",
-  "Chaque personne s’inscrit en présentant ses ressources et ses dépenses. [à vérifier avec le centre]",
-  "Les denrées sont remises aux personnes inscrites. [à compléter]",
-];
-const stepTitles = ["Collecte", "Tri et stockage", "Inscription et accueil", "Distribution"];
-
 if (gallerySlides.length && currentPhoto) {
   const lightboxImage = dialog.querySelector(".lightbox-image");
   let activePhotoIndex = 0;
@@ -100,36 +91,27 @@ if (gallerySlides.length && currentPhoto) {
     }
   });
   dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
-  });
-}
-
-if (stepButtons.length && stepDetail) {
-  stepButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const index = Number(button.dataset.step);
-      stepButtons.forEach((item, itemIndex) => {
-        const selected = itemIndex === index;
-        item.classList.toggle("is-active", selected);
-        item.setAttribute("aria-selected", String(selected));
-      });
-      stepDetail.querySelector("h3").textContent = stepTitles[index];
-      stepDetail.querySelector("p").textContent = stepDescriptions[index];
-    });
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    if (!target.closest(".lightbox-image, .lightbox-caption, .lightbox-arrow, .lightbox-close, .lightbox-logo")) {
+      dialog.close();
+    }
   });
 }
 
 if (articleTabs.length && articleContent) {
   function selectArticle(index) {
     const isPortrait = index === 1;
+    const isAffluence = index === 4;
     portraitContent.hidden = !isPortrait;
-    articleContent.hidden = isPortrait;
+    affluenceContent.hidden = !isAffluence;
+    articleContent.hidden = isPortrait || isAffluence;
     articleTabs.forEach((item, itemIndex) => {
       const selected = itemIndex === index;
       item.classList.toggle("is-active", selected);
       item.setAttribute("aria-selected", String(selected));
     });
-    if (!isPortrait) {
+    if (!isPortrait && !isAffluence) {
       articleContent.querySelector(".author").textContent = `Par ${members[index]}`;
       articleContent.querySelector("h3").textContent = articleTitles[index];
     }

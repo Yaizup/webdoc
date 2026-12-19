@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#98142a" />
     <meta name="description" content="Les articles du webdocumentaire Du don à l’assiette sur les Restos du Cœur." />
-    <title>Articles — Du don à l’assiette</title>
+    <title>Articles</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" href="media/logo2.png">
     <script src="./js/script.js" defer></script>
   </head>
   <body class="min-w-[320px] min-h-screen m-0 bg-[#fffaf7] text-[#271d1d] leading-[1.65] antialiased [font-family:-apple-system,BlinkMacSystemFont,'Segoe_UI',sans-serif] [font-synthesis:none] [text-rendering:optimizeLegibility]">
@@ -35,10 +36,11 @@
               <a href="./articles.html?article=1#articles">Portrait</a>
               <a href="./articles.html?article=2#articles">Entretien</a>
               <a href="./articles.html?article=3#articles">Citation / infographie</a>
+              <a href="./articles.html?article=4#articles">100 000 de plus</a>
             </div>
           </details>
           <a href="./statistiques.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Statistiques</a>
-          <a href="./photos.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Photos</a>
+          <a href="./photos.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Galerie</a>
           <a href="./medias.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Vidéo &amp; audio</a>
           </nav>
         </details>
@@ -51,6 +53,7 @@
             <button type="button" role="tab" aria-selected="false" data-article="1" class="article-tab">Portrait</button>
             <button type="button" role="tab" aria-selected="false" data-article="2" class="article-tab">Entretien</button>
             <button type="button" role="tab" aria-selected="false" data-article="3" class="article-tab">Citation / infographie</button>
+            <button type="button" role="tab" aria-selected="false" data-article="4" class="article-tab">100 000 de plus</button>
           </div>
           <article id="article-01" aria-live="polite" class="article-content registration-content">
             <p class="article-kicker">Synthèse · Restos du Cœur</p>
@@ -129,8 +132,12 @@
           <article class="article-content portrait-content" aria-live="polite" hidden>
             <p class="article-kicker">Portrait · Les Restos du Cœur de Meaux</p>
             <p class="author">Par Nathan Chupin · décembre 2026</p>
-            <h3>Yassine, bénévole aux Restos du Cœur : « On crée du lien humain »</h3>
+            <h3>Yassine, bénévole aux Restos du Cœur : <br>« On crée du lien humain »</h3>
             <p class="article-lead">Depuis l’été 2026, Yassine est bénévole au centre des Restos du Cœur de Meaux. Collecte chez les commerçants, tri des denrées et accueil des familles rythment ses journées. Il raconte comment l’aide alimentaire repose à la fois sur la logistique et sur les relations humaines.</p>
+            <figure class="portrait-photo">
+              <img src="./media/yassine.jpg" alt="Yassine, bénévole aux Restos du Cœur de Meaux, présente des denrées collectées." />
+              <figcaption>Yassine lors d’une collecte alimentaire.</figcaption>
+            </figure>
 
             <section class="article-section" aria-labelledby="portrait-engagement">
               <h4 id="portrait-engagement">Pourquoi est-il devenu bénévole ?</h4>
@@ -159,6 +166,40 @@
             </section>
 
             <p class="article-source-note">Portrait réalisé à partir de l’entretien de Yassine, bénévole aux Restos du Cœur de Meaux, décembre 2026.</p>
+          </article>
+          <article class="article-content affluence-content" aria-live="polite" hidden>
+            <p class="article-kicker">Reportage · Restos du Cœur</p>
+            <p class="author">Par Nicolas Venant · 16 décembre 2026 · IUT Gustave Eiffel</p>
+            <h3>100 000 de plus en un an : les Restos du Cœur face à l’affluence</h3>
+            <p class="article-lead">En 2025-2026, les Restos du Cœur ont accueilli 1,4 million de personnes, soit 9 % de plus qu’un an plus tôt. État des lieux à partir des données publiques : l’ampleur de la hausse, les explications avancées et les limites de l’aide.</p>
+
+            <section class="article-section" aria-labelledby="affluence-hausse">
+              <h4 id="affluence-hausse">Une demande en hausse</h4>
+              <p>La demande d’aide alimentaire ne faiblit pas. Les Restos du Cœur ont accueilli 100 000 personnes de plus en un an, soit une hausse de 9 %. Lors de la campagne 2025-2026, l’association a servi 186 millions de repas à 1,4 million de personnes.</p>
+              <p>Cette progression surprend. Elle intervient alors que l’inflation ralentit, ce que la presse économique résume comme le paradoxe d’une pauvreté qui augmente malgré une inflation stable. Les sources consultées n’expliquent pas entièrement cette hausse.</p>
+            </section>
+
+            <section class="article-section" aria-labelledby="affluence-difficultes">
+              <h4 id="affluence-difficultes">Des difficultés qui dépassent l’alimentation</h4>
+              <p>Le panier alimentaire ne dit pas tout des difficultés rencontrées. D’après une étude, 40 % des bénéficiaires de l’aide alimentaire connaissent aussi la précarité résidentielle. Entre 2018 et 2025, l’association a accueilli 5,5 millions de personnes.</p>
+            </section>
+
+            <section class="article-section" aria-labelledby="affluence-moyens">
+              <h4 id="affluence-moyens">Une organisation sous tension</h4>
+              <p>Pour répondre à cette demande, l’association s’appuie sur 80 000 bénévoles réguliers, 31 300 bénévoles ponctuels et 2 275 lieux d’accueil.</p>
+              <p>Cette affluence met pourtant l’organisation sous tension. Selon un média économique, l’association se dit à la limite de ce qu’elle peut faire financièrement, et certains centres réduisent de 14 à 20 % le nombre de repas par personne pour accueillir plus de monde.</p>
+              <p>Reste une question que les chiffres ne tranchent pas : jusqu’où l’aide pourra-t-elle suivre la demande ?</p>
+            </section>
+
+            <section class="article-section article-sources" aria-labelledby="affluence-sources">
+              <h4 id="affluence-sources">Sources</h4>
+              <ul>
+                <li>Journal de l’Économie, « Pourquoi les Restos du Cœur accueillent plus de monde alors que l’inflation ralentit » : <a href="https://www.journaldeleconomie.fr/?p=50397" target="_blank" rel="noopener noreferrer">journaldeleconomie.fr</a>.</li>
+                <li>Restos du Cœur, rapport annuel 2025-2026 : <a href="https://www.restosducoeur.org/wp-content/uploads/2016/04/restos_ra-essentiels-25_26-bd.pdf" target="_blank" rel="noopener noreferrer">rapport annuel (PDF)</a>.</li>
+                <li>Banque des Territoires, « Précarité alimentaire : les Restos du Cœur ont accueilli 5,5 millions de personnes entre 2018 et 2025 » : <a href="https://www.banquedesterritoires.fr/precarite-alimentaire-les-restos-du-coeur-ont-accueilli-55-millions-de-personnes-entre-2018-et-2025" target="_blank" rel="noopener noreferrer">banquedesterritoires.fr</a>.</li>
+                <li>Économie Matin, « Restos du Cœur : le paradoxe d’une pauvreté qui croît malgré l’inflation stable » : <a href="https://www.economiematin.fr/?p=242273" target="_blank" rel="noopener noreferrer">economiematin.fr</a>.</li>
+              </ul>
+            </section>
           </article>
         </section>
       </main>

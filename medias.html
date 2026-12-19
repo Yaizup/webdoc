@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#98142a" />
     <meta name="description" content="Reportage vidéo et sonore du webdocumentaire Du don à l’assiette." />
-    <title>Vidéo &amp; audio — Du don à l’assiette</title>
+    <title>Reportage</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" href="media/logo2.png">
     <script src="./js/script.js" defer></script>
   </head>
   <body class="min-w-[320px] min-h-screen m-0 bg-[#fffaf7] text-[#271d1d] leading-[1.65] antialiased [font-family:-apple-system,BlinkMacSystemFont,'Segoe_UI',sans-serif] [font-synthesis:none] [text-rendering:optimizeLegibility]">
@@ -35,10 +36,11 @@
               <a href="./articles.html?article=1#articles">Portrait</a>
               <a href="./articles.html?article=2#articles">Entretien</a>
               <a href="./articles.html?article=3#articles">Citation / infographie</a>
+              <a href="./articles.html?article=4#articles">100 000 de plus</a>
             </div>
           </details>
           <a href="./statistiques.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Statistiques</a>
-          <a href="./photos.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Photos</a>
+          <a href="./photos.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Galerie</a>
           <a href="./medias.html" aria-current="page" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38] max-[760px]:aria-[current=page]:!font-bold max-[760px]:aria-[current=page]:!text-[#98142a]">Vidéo &amp; audio</a>
           </nav>
         </details>
@@ -47,21 +49,33 @@
         <section id="medias" class="page card media-page w-[min(100%_-_40px,1080px)] mx-auto my-[46px] border border-[#f0e5e1] rounded-[26px] bg-white p-[clamp(26px,5vw,54px)] shadow-[0_20px_55px_rgb(67_30_25_/_8%)] max-[760px]:w-[min(100%_-_28px,1080px)] max-[760px]:my-6 max-[760px]:rounded-[20px] max-[760px]:px-5 max-[760px]:py-[26px]">
           <h2>Vidéo &amp; audio</h2>
           <p class="lead">Découvrez le reportage en images et en sons.</p>
-          <div class="media-grid">
-            <section id="interview" class="media-item scroll-mt-24">
-              <h3>Interview</h3>
-              <div class="media-placeholder">
-                <p>La vidéo de l’interview sera ajoutée ici.</p>
+          <div class="media-feature-list">
+            <section id="interview" class="media-feature video-feature scroll-mt-24">
+              <div class="video-preview">
+                <iframe src="https://www.youtube.com/embed/2j-G4zgRpLk" title="Reportage des Restos du Cœur" loading="lazy" referrerpolicy="origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+              <div class="media-feature-copy">
+                <h3>Le reportage</h3>
+                <p>Découvrez notre reportage sur les Restos du Cœur.</p>
+                <a class="video-external-link" href="https://www.youtube.com/watch?v=2j-G4zgRpLk" target="_blank" rel="noopener noreferrer">Ouvrir le reportage sur YouTube</a>
               </div>
             </section>
-            <section class="media-item">
-              <h3>Le reportage sonore</h3>
-              <p>Environ 1 min 30, avec sons d’ambiance et extraits d’entretiens.</p>
-              <div class="media-placeholder">
-                <audio controls preload="metadata" loop>
-              <source src="media/audio_resto.mp3" type="audio/mpeg" />
-              Votre navigateur ne supporte pas la lecture audio.
-            </audio>
+            <section class="media-feature audio-feature">
+              <div class="audio-art" aria-hidden="true">
+                <svg viewBox="0 0 120 56">
+                  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
+                    <path d="M10 23v10M22 16v24M34 10v36M46 18v20M58 6v44M70 18v20M82 10v36M94 16v24M106 23v10" />
+                  </g>
+                </svg>
+              </div>
+              <div class="media-feature-copy">
+                <span class="audio-badge">Podcast audio</span>
+                <h3>Présentation des Restos du Cœur</h3>
+                <p>Découvrez en audio l’association, sa mission et l’engagement de ses bénévoles.</p>
+                <audio class="podcast-player" controls preload="metadata">
+                  <source src="./media/audio_resto.mp3" type="audio/mpeg" />
+                  Votre navigateur ne supporte pas la lecture audio.
+                </audio>
               </div>
             </section>
           </div>

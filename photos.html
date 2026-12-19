@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#98142a" />
     <meta name="description" content="Galerie photo du webdocumentaire Du don à l’assiette." />
-    <title>Photos — Du don à l’assiette</title>
+    <title>Galerie — Du don à l’assiette</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./css/styles.css" />
     <script src="./js/script.js" defer></script>
+    <link rel="icon" type="image/png" href="media/logo2.png">
   </head>
   <body class="min-w-[320px] min-h-screen m-0 bg-[#fffaf7] text-[#271d1d] leading-[1.65] antialiased [font-family:-apple-system,BlinkMacSystemFont,'Segoe_UI',sans-serif] [font-synthesis:none] [text-rendering:optimizeLegibility]">
     <div class="flex min-h-screen flex-col">
@@ -35,10 +36,11 @@
               <a href="./articles.html?article=1#articles">Portrait</a>
               <a href="./articles.html?article=2#articles">Entretien</a>
               <a href="./articles.html?article=3#articles">Citation / infographie</a>
+              <a href="./articles.html?article=4#articles">100 000 de plus</a>
             </div>
           </details>
           <a href="./statistiques.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Statistiques</a>
-          <a href="./photos.html" aria-current="page" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38] max-[760px]:aria-[current=page]:!font-bold max-[760px]:aria-[current=page]:!text-[#98142a]">Photos</a>
+          <a href="./photos.html" aria-current="page" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38] max-[760px]:aria-[current=page]:!font-bold max-[760px]:aria-[current=page]:!text-[#98142a]">Galerie</a>
           <a href="./medias.html" class="max-[760px]:!block max-[760px]:!rounded-lg max-[760px]:!px-3 max-[760px]:!py-2 max-[760px]:!text-base max-[760px]:!font-sans max-[760px]:!font-semibold max-[760px]:!text-[#403a38]">Vidéo &amp; audio</a>
           </nav>
         </details>
@@ -51,33 +53,73 @@
             <p class="lead">Des gestes, des rencontres et les coulisses de la solidarité.</p>
           </div>
           <div role="region" aria-label="Galerie photo" aria-roledescription="carrousel" class="gallery">
-            <div class="gallery-topline"><span>Galerie du reportage</span><span>04 images</span></div>
+            <div class="gallery-topline"><span>Galerie du reportage</span><span>12 images</span></div>
             <div class="gallery-stage">
-              <span aria-live="polite" class="gallery-count"><span class="current-photo">1</span> / <span class="total-photos">4</span></span>
+              <span aria-live="polite" class="gallery-count"><span class="current-photo">1</span> / <span class="total-photos">12</span></span>
               <button class="gallery-arrow gallery-previous" type="button" aria-label="Photo précédente"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg></button>
               <figure data-slide="0" class="gallery-slide is-active">
-                <button type="button" data-photo="0" aria-label="Agrandir la photo 1 : distribution alimentaire" class="photo-button"><img src="./media/IMG_0933.jpg" alt="Une bénévole prépare des denrées sur les étagères du centre."></button>
-                <figcaption>Photo 01 <span>— distribution alimentaire</span></figcaption>
+                <button type="button" data-photo="0" aria-label="Agrandir la photo 1 : préparation des denrées" class="photo-button"><img src="./media/IMG_0933.jpg" alt="Une bénévole prépare des denrées sur les étagères du centre."></button>
+                <figcaption>Photo 01 <span>— préparation des denrées</span></figcaption>
               </figure>
               <figure data-slide="1" hidden class="gallery-slide">
-                <button type="button" data-photo="1" aria-label="Agrandir la photo 2 : espace d’accueil des enfants" class="photo-button"><img src="./media/IMG_0880.jpg" alt="Un espace d’accueil des enfants avec des jeux et des jouets."></button>
-                <figcaption>Photo 02 <span>— espace d’accueil des enfants</span></figcaption>
+                <button type="button" data-photo="1" aria-label="Agrandir la photo 2 : livres pour enfants" class="photo-button"><img src="./media/IMG_0936.jpg" alt="Des livres pour enfants rangés dans une caisse au centre."></button>
+                <figcaption>Photo 02 <span>— livres pour les enfants</span></figcaption>
               </figure>
               <figure data-slide="2" hidden class="gallery-slide">
-                <button type="button" data-photo="2" aria-label="Agrandir la photo 3 : préparation des denrées" class="photo-button"><img src="./media/IMG_0861.jpg" alt="Des caisses de pommes de terre et d’oignons stockées dans le centre."></button>
-                <figcaption>Photo 03 <span>— préparation des denrées</span></figcaption>
+                <button type="button" data-photo="2" aria-label="Agrandir la photo 3 : espace d’accueil" class="photo-button"><img src="./media/IMG_0935.jpg" alt="Espace d’accueil avec des vêtements, des jeux et des livres."></button>
+                <figcaption>Photo 03 <span>— espace d’accueil</span></figcaption>
               </figure>
               <figure data-slide="3" hidden class="gallery-slide">
-                <button type="button" data-photo="3" aria-label="Agrandir la photo 4 : point de distribution alimentaire" class="photo-button"><img src="./media/distribution.png" alt="Des personnes accueillies et des denrées dans un point de distribution alimentaire."></button>
-                <figcaption>Photo 04 <span>— point de distribution alimentaire</span></figcaption>
+                <button type="button" data-photo="3" aria-label="Agrandir la photo 4 : produits frais" class="photo-button"><img src="./media/IMG_0925.jpg" alt="Des fruits et légumes frais rangés dans des cagettes."></button>
+                <figcaption>Photo 04 <span>— produits frais</span></figcaption>
+              </figure>
+              <figure data-slide="4" hidden class="gallery-slide">
+                <button type="button" data-photo="4" aria-label="Agrandir la photo 5 : réserve alimentaire" class="photo-button"><img src="./media/IMG_0890.jpg" alt="Rayonnages de la réserve avec des denrées alimentaires et des cartons."></button>
+                <figcaption>Photo 05 <span>— réserve alimentaire</span></figcaption>
+              </figure>
+              <figure data-slide="5" hidden class="gallery-slide">
+                <button type="button" data-photo="5" aria-label="Agrandir la photo 6 : préparation des produits frais" class="photo-button"><img src="./media/IMG_0862.jpg" alt="Une bénévole prépare des produits frais pour la distribution."></button>
+                <figcaption>Photo 06 <span>— préparation des produits frais</span></figcaption>
+              </figure>
+              <figure data-slide="6" hidden class="gallery-slide">
+                <button type="button" data-photo="6" aria-label="Agrandir la photo 7 : portrait de Coluche" class="photo-button"><img src="./media/IMG_0934.jpg" alt="Portrait de Coluche sur une affiche des Restos du Cœur."></button>
+                <figcaption>Photo 07 <span>— portrait de Coluche</span></figcaption>
+              </figure>
+              <figure data-slide="7" hidden class="gallery-slide">
+                <button type="button" data-photo="7" aria-label="Agrandir la photo 8 : chargement du camion" class="photo-button"><img src="./media/IMG_0916.jpg" alt="Un bénévole charge des cagettes alimentaires dans un camion."></button>
+                <figcaption>Photo 08 <span>— chargement du camion</span></figcaption>
+              </figure>
+              <figure data-slide="8" hidden class="gallery-slide">
+                <button type="button" data-photo="8" aria-label="Agrandir la photo 9 : espace vêtements" class="photo-button"><img src="./media/IMG_0859.jpg" alt="Espace de rangement des vêtements avec des jouets pour enfants."></button>
+                <figcaption>Photo 09 <span>— espace vêtements</span></figcaption>
+              </figure>
+              <figure data-slide="9" hidden class="gallery-slide">
+                <button type="button" data-photo="9" aria-label="Agrandir la photo 10 : tri des denrées" class="photo-button"><img src="./media/tri.png" alt="Des bénévoles trient des produits alimentaires avant leur distribution."></button>
+                <figcaption>Photo 10 <span>— tri des denrées</span></figcaption>
+              </figure>
+              <figure data-slide="10" hidden class="gallery-slide">
+                <button type="button" data-photo="10" aria-label="Agrandir la photo 11 : bénévoles au centre" class="photo-button"><img src="./media/benevoles_phtoto.png" alt="Deux bénévoles dans l’espace de distribution alimentaire."></button>
+                <figcaption>Photo 11 <span>— bénévoles au centre</span></figcaption>
+              </figure>
+              <figure data-slide="11" hidden class="gallery-slide">
+                <button type="button" data-photo="11" aria-label="Agrandir la photo 12 : Yassine lors d’une collecte" class="photo-button"><img src="./media/yassine.jpg" alt="Yassine présente des denrées alimentaires collectées."></button>
+                <figcaption>Photo 12 <span>— Yassine lors d’une collecte</span></figcaption>
               </figure>
               <button type="button" aria-label="Photo suivante" class="gallery-arrow gallery-next"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button>
             </div>
             <div role="group" aria-label="Choisir une photo" class="gallery-thumbnails">
-              <button type="button" aria-label="Afficher la photo 1 : distribution alimentaire" aria-current="true" data-go-to="0" class="gallery-thumb is-active"><span class="thumb-image"><img src="./media/IMG_0933.jpg" alt="" /><b>01</b></span><span class="thumb-label">Distribution</span></button>
-              <button type="button" aria-label="Afficher la photo 2 : espace enfants" data-go-to="1" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0880.jpg" alt="" /><b>02</b></span><span class="thumb-label">Espace enfants</span></button>
-              <button type="button" aria-label="Afficher la photo 3 : préparation des denrées" data-go-to="2" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0861.jpg" alt="" /><b>03</b></span><span class="thumb-label">Préparation</span></button>
-              <button type="button" aria-label="Afficher la photo 4 : point de distribution" data-go-to="3" class="gallery-thumb"><span class="thumb-image"><img src="./media/distribution.png" alt="" /><b>04</b></span><span class="thumb-label">Distribution</span></button>
+              <button type="button" aria-label="Afficher la photo 1 : préparation des denrées" aria-current="true" data-go-to="0" class="gallery-thumb is-active"><span class="thumb-image"><img src="./media/IMG_0933.jpg" alt="" /><b>01</b></span><span class="thumb-label">Préparation</span></button>
+              <button type="button" aria-label="Afficher la photo 2 : livres pour enfants" data-go-to="1" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0936.jpg" alt="" /><b>02</b></span><span class="thumb-label">Livres</span></button>
+              <button type="button" aria-label="Afficher la photo 3 : espace d’accueil" data-go-to="2" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0935.jpg" alt="" /><b>03</b></span><span class="thumb-label">Accueil</span></button>
+              <button type="button" aria-label="Afficher la photo 4 : produits frais" data-go-to="3" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0925.jpg" alt="" /><b>04</b></span><span class="thumb-label">Produits frais</span></button>
+              <button type="button" aria-label="Afficher la photo 5 : réserve alimentaire" data-go-to="4" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0890.jpg" alt="" /><b>05</b></span><span class="thumb-label">Réserve</span></button>
+              <button type="button" aria-label="Afficher la photo 6 : préparation des produits frais" data-go-to="5" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0862.jpg" alt="" /><b>06</b></span><span class="thumb-label">Distribution</span></button>
+              <button type="button" aria-label="Afficher la photo 7 : portrait de Coluche" data-go-to="6" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0934.jpg" alt="" /><b>07</b></span><span class="thumb-label">Coluche</span></button>
+              <button type="button" aria-label="Afficher la photo 8 : chargement du camion" data-go-to="7" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0916.jpg" alt="" /><b>08</b></span><span class="thumb-label">Camion</span></button>
+              <button type="button" aria-label="Afficher la photo 9 : espace vêtements" data-go-to="8" class="gallery-thumb"><span class="thumb-image"><img src="./media/IMG_0859.jpg" alt="" /><b>09</b></span><span class="thumb-label">Vêtements</span></button>
+              <button type="button" aria-label="Afficher la photo 10 : tri des denrées" data-go-to="9" class="gallery-thumb"><span class="thumb-image"><img src="./media/tri.png" alt="" /><b>10</b></span><span class="thumb-label">Tri</span></button>
+              <button type="button" aria-label="Afficher la photo 11 : bénévoles au centre" data-go-to="10" class="gallery-thumb"><span class="thumb-image"><img src="./media/benevoles_phtoto.png" alt="" /><b>11</b></span><span class="thumb-label">Bénévoles</span></button>
+              <button type="button" aria-label="Afficher la photo 12 : Yassine lors d’une collecte" data-go-to="11" class="gallery-thumb"><span class="thumb-image"><img src="./media/yassine.jpg" alt="" /><b>12</b></span><span class="thumb-label">Yassine</span></button>
             </div>
           </div>
         </section>
@@ -88,13 +130,14 @@
       </footer>
       <dialog aria-label="Photo agrandie" class="lightbox">
         <div class="lightbox-content">
+          <img class="lightbox-logo" src="./media/logo.png" alt="Du don à l’assiette" />
           <button type="button" aria-label="Photo précédente" class="lightbox-arrow lightbox-previous"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg></button>
           <figure class="lightbox-figure">
             <img class="lightbox-image" alt="" />
             <figcaption class="lightbox-caption"></figcaption>
           </figure>
           <button type="button" aria-label="Photo suivante" class="lightbox-arrow lightbox-next"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button>
-          <button type="button" aria-label="Fermer la photo agrandie" class="lightbox-close">×</button>
+          <button type="button" aria-label="Fermer la photo agrandie" class="lightbox-close"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
         </div>
       </dialog>
     </div>
